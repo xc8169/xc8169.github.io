@@ -1,15 +1,18 @@
-# Chuang Xiao — DFOS research portfolio
+# Chuang Xiao — distributed fiber optic sensing
 
-Personal research portfolio covering distributed fiber optic sensing for multiphase flow, pipeline monitoring, and physics-based inversion.
+[Open the public portfolio](https://xc8169.github.io/)
 
-Public website: https://xc8169.github.io/
+Research and engineering interests:
 
-## Website files
+- Multiphase flow monitoring and inflow allocation
+- Sand detection
+- Structural vibration monitoring
+- Seismic sensing and inversion
 
-This repository contains the deployable website. The homepage is `index.html`; project details are in `projects/`; experimental flow videos and figures are in `assets/`. No ChatGPT account or application server is required to view the site.
+## Website
 
-## Deployment
+The portfolio is a self-contained static page in `index.html`, with embedded styles and conceptual application illustrations. Project details use the `?view=` links; the original project URLs redirect to those views. Flow videos, publications, and the CV are stored in `assets/`.
 
-GitHub Pages uses the workflow in `.github/workflows/pages.yml` on pushes to `main`. In repository Settings → Pages, choose GitHub Actions as the publishing source.
+The illustrations explain sensing applications. They are not experimental measurements. The flow videos are excerpts from Chuang Xiao’s ATCE research presentation.
 
-To preview locally, run `python3 -m http.server 8000` from this directory and open http://localhost:8000.
+GitHub Pages publishes updates to `main` through `.github/workflows/pages.yml`. No ChatGPT account or application server is required.
